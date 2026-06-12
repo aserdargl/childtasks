@@ -1,0 +1,6 @@
+{
+  "name": "Çocuk Görev Takip",
+  "description": "Ebeveynlerin çocukları için görevler tanımlayacağı ve çocukların bunları takip edip yaptı işaretleyeceği şifreli ve eğlenceli görev takip uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
